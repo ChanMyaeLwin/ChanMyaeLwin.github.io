@@ -481,6 +481,178 @@
         font-weight: 800;
       }
 
+      .coaching-service {
+        display: grid;
+        grid-template-columns: minmax(0, 1.12fr) minmax(280px, 0.88fr);
+        gap: 28px;
+        align-items: start;
+        margin-top: 28px;
+        border: 1px solid rgba(31, 111, 191, 0.22);
+        border-radius: 6px;
+        padding: 28px;
+        background:
+          linear-gradient(135deg, rgba(244, 247, 251, 0.96), rgba(255, 255, 255, 0.98)),
+          var(--white);
+        box-shadow: 0 16px 36px rgba(9, 33, 63, 0.08);
+      }
+
+      .coaching-label {
+        display: inline-flex;
+        margin-bottom: 12px;
+        border-radius: 999px;
+        padding: 6px 12px;
+        background: rgba(31, 111, 191, 0.1);
+        color: var(--blue);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .coaching-service h3 {
+        margin-bottom: 12px;
+        color: var(--navy);
+        font-size: clamp(24px, 3vw, 34px);
+        line-height: 1.18;
+      }
+
+      .coaching-copy {
+        margin-bottom: 20px;
+        color: var(--muted);
+      }
+
+      .coaching-highlights {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        margin: 0 0 22px;
+        padding: 0;
+        list-style: none;
+      }
+
+      .coaching-highlights li {
+        border-left: 3px solid var(--blue);
+        background: var(--white);
+        padding: 10px 12px;
+        color: var(--navy);
+        font-weight: 800;
+      }
+
+      .session-strip {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 22px;
+      }
+
+      .session-strip span {
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        padding: 10px 12px;
+        background: var(--white);
+        color: var(--steel);
+        font-weight: 800;
+      }
+
+      .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+      }
+
+      .price-card {
+        position: relative;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        padding: 18px;
+        background: var(--white);
+      }
+
+      .price-card.featured {
+        border-color: rgba(31, 111, 191, 0.5);
+        box-shadow: 0 12px 28px rgba(31, 111, 191, 0.12);
+      }
+
+      .price-card h4 {
+        margin: 0 0 8px;
+        color: var(--navy);
+        font-size: 17px;
+      }
+
+      .price {
+        margin-bottom: 14px;
+        color: var(--blue);
+        font-size: 25px;
+        font-weight: 800;
+        line-height: 1.1;
+      }
+
+      .price span {
+        display: block;
+        margin-top: 4px;
+        color: var(--steel);
+        font-size: 13px;
+      }
+
+      .price-card ul,
+      .promotion-list {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .price-card li,
+      .promotion-list li {
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.45;
+      }
+
+      .price-card li::before,
+      .promotion-list li::before {
+        color: #16824b;
+        font-weight: 800;
+        content: "+ ";
+      }
+
+      .promotion-box {
+        margin-top: 16px;
+        border: 1px solid rgba(31, 111, 191, 0.2);
+        border-radius: 6px;
+        padding: 18px;
+        background: var(--white);
+      }
+
+      .promotion-box h4 {
+        margin-bottom: 10px;
+        color: var(--navy);
+        font-size: 17px;
+      }
+
+      .discount-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+
+      .discount-row span {
+        border-radius: 4px;
+        padding: 8px 10px;
+        background: var(--soft);
+        color: var(--navy);
+        font-weight: 800;
+      }
+
+      .coaching-visual img {
+        width: 100%;
+        border: 1px solid rgba(9, 33, 63, 0.16);
+        border-radius: 6px;
+        box-shadow: 0 18px 42px rgba(9, 33, 63, 0.14);
+      }
+
       .lawkadat-panel {
         display: grid;
         grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
@@ -810,6 +982,15 @@
         .stack-grid {
           grid-template-columns: 1fr;
         }
+
+        .coaching-service {
+          grid-template-columns: 1fr;
+        }
+
+        .pricing-grid,
+        .session-strip {
+          grid-template-columns: 1fr;
+        }
       }
 
       @media (max-width: 620px) {
@@ -831,6 +1012,14 @@
         .card-grid,
         .project-grid,
         .engagement-list {
+          grid-template-columns: 1fr;
+        }
+
+        .coaching-service {
+          padding: 20px;
+        }
+
+        .coaching-highlights {
           grid-template-columns: 1fr;
         }
 
@@ -1185,6 +1374,84 @@
             <div class="service-item">Technical Support</div>
             <div class="service-item">Digital Transformation Consulting</div>
           </div>
+          <article class="coaching-service">
+            <div class="coaching-content">
+              <span class="coaching-label">Weekend Coaching Program</span>
+              <h3>Your Personal IT &amp; AI Coaching for Leaders</h3>
+              <p class="coaching-copy">
+                Simple explanation, practical use, and real business impact for
+                leaders who want to understand IT and AI, solve daily technology
+                challenges, apply AI to business performance, and stay updated
+                with confidence.
+              </p>
+              <ul class="coaching-highlights">
+                <li>Understand IT &amp; AI in a simple way</li>
+                <li>Solve daily IT challenges</li>
+                <li>Use AI to boost business performance</li>
+                <li>Stay updated and confident with technology</li>
+              </ul>
+              <div class="session-strip" aria-label="Session information">
+                <span>Every Saturday &amp; Sunday</span>
+                <span>12:00 PM</span>
+                <span>50-90 minutes</span>
+              </div>
+              <div class="pricing-grid" aria-label="IT and AI coaching pricing">
+                <section class="price-card">
+                  <h4>Basic Plan</h4>
+                  <div class="price">300,000 MMK <span>/ Month</span></div>
+                  <ul>
+                    <li>4 weekend sessions per month</li>
+                    <li>5-minute IT/AI videos every 3 days</li>
+                    <li>Q&amp;A on WhatsApp</li>
+                    <li>Session summary and notes</li>
+                    <li>AI tools recommendations</li>
+                  </ul>
+                </section>
+                <section class="price-card featured">
+                  <h4>Standard Plan</h4>
+                  <div class="price">500,000 MMK <span>/ Month</span></div>
+                  <ul>
+                    <li>Everything in Basic Plan</li>
+                    <li>Priority Q&amp;A and support</li>
+                    <li>Real case discussion across business areas</li>
+                    <li>Custom AI workflow for your team</li>
+                    <li>More practical examples</li>
+                  </ul>
+                </section>
+                <section class="price-card">
+                  <h4>Premium Plan</h4>
+                  <div class="price">1,000,000 MMK <span>/ Month</span></div>
+                  <ul>
+                    <li>Everything in Standard Plan</li>
+                    <li>Personalized 1:1 coaching</li>
+                    <li>Unlimited Q&amp;A during the week</li>
+                    <li>Deep AI strategy for your work</li>
+                    <li>Monthly action plan and review</li>
+                  </ul>
+                </section>
+              </div>
+              <div class="promotion-box">
+                <h4>Promotions &amp; Team Discount</h4>
+                <div class="discount-row" aria-label="Team discount tiers">
+                  <span>3 person: 15% off</span>
+                  <span>4 person: 20% off</span>
+                  <span>5 person: 30% off</span>
+                </div>
+                <ul class="promotion-list">
+                  <li>Free for all plans: 5-minute IT/AI videos every 3 days</li>
+                  <li>Session record available as optional support</li>
+                  <li>Program start date: Sunday, 14 June 2026</li>
+                </ul>
+              </div>
+            </div>
+            <figure class="coaching-visual">
+              <img
+                src="iPortfolio/assets/img/it-ai-coaching-for-leaders.png"
+                alt="IT and AI Coaching for Leaders pricing and promotion flyer"
+                loading="lazy"
+              />
+            </figure>
+          </article>
         </div>
       </section>
 
